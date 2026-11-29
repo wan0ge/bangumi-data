@@ -50,9 +50,12 @@ jobs:
             if(d[0] && d[0].name) console.log(d[0].name.replace(/^v/,''));
           " 2>/dev/null || echo "")
           if [ -z "$UP_VER" ]; then
+            # 只纳入语义化版本标签，排除 delete 等非版本 tag：
+            # 字母开头的引用经 sort -V 会排在数字之后，tail -1 会误取为最新版本
             UP_VER=$(git ls-remote --tags https://github.com/bangumi-data/bangumi-data.git 2>/dev/null \
               | grep -v '\^{}' | awk '{print $2}' \
-              | sed 's|refs/tags/v||' | sort -V | tail -1)
+              | sed -E 's|^refs/tags/v?||' \
+              | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
           fi
           echo "version=$UP_VER" >> $GITHUB_OUTPUT
           echo "::notice::上游最新版本: ${UP_VER:-未知}"
