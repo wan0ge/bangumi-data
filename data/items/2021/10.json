@@ -892,6 +892,12 @@
       {
         "site": "acgnx",
         "id": "見子|看得見"
+      },
+      {
+        "site": "abema",
+        "id": "25-331",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -3332,6 +3338,12 @@
       {
         "site": "acgnx",
         "id": "國王排名"
+      },
+      {
+        "site": "prime",
+        "id": "B0DYVSHH3Z",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -4603,7 +4615,7 @@
       },
       {
         "site": "prime",
-        "id": "B0H3341BYM",
+        "id": "B0HLPMCMXT",
         "begin": "",
         "broadcast": ""
       },
@@ -4862,7 +4874,7 @@
       },
       {
         "site": "prime",
-        "id": "B0D57F7DJR",
+        "id": "B0FM831WX4",
         "begin": "",
         "broadcast": ""
       },

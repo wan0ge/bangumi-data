@@ -4992,6 +4992,12 @@
       {
         "site": "dmhy",
         "id": "小小光之美少女"
+      },
+      {
+        "site": "abema",
+        "id": "5-81",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -5557,6 +5563,12 @@
       {
         "site": "aniList",
         "id": "188131"
+      },
+      {
+        "site": "abema",
+        "id": "622-5",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

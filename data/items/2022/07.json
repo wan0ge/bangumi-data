@@ -1345,7 +1345,7 @@
       },
       {
         "site": "prime",
-        "id": "B0DWFDYQTP",
+        "id": "B0HLCFG679",
         "begin": "",
         "broadcast": ""
       },
@@ -1368,6 +1368,12 @@
       {
         "site": "acgnx",
         "id": "來自深淵"
+      },
+      {
+        "site": "abema",
+        "id": "25-213",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -2211,6 +2217,12 @@
       {
         "site": "acgnx",
         "id": "打工 魔王"
+      },
+      {
+        "site": "abema",
+        "id": "25-242",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -3689,6 +3701,12 @@
       {
         "site": "acgnx",
         "id": "黑之召喚士"
+      },
+      {
+        "site": "prime",
+        "id": "B0DSCFHX9K",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

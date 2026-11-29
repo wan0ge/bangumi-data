@@ -1252,7 +1252,7 @@
       },
       {
         "site": "prime",
-        "id": "B073S26RH6",
+        "id": "B0GYGJWF2H",
         "begin": "",
         "broadcast": ""
       },
@@ -3642,6 +3642,12 @@
       {
         "site": "acgnx",
         "id": "NEW GAME"
+      },
+      {
+        "site": "abema",
+        "id": "25-43zr98hyeb55",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

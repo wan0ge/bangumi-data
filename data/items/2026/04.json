@@ -529,7 +529,7 @@
       },
       {
         "site": "prime",
-        "id": "B0F487ZZW2",
+        "id": "B0HF4JRFTP",
         "begin": "",
         "broadcast": ""
       },
@@ -659,7 +659,7 @@
       },
       {
         "site": "prime",
-        "id": "B0GWCJRK7D",
+        "id": "B0GFXZRX79",
         "begin": "",
         "broadcast": ""
       },
@@ -1706,7 +1706,7 @@
       },
       {
         "site": "prime",
-        "id": "B0GW7C413Z",
+        "id": "B0GWDL42PK",
         "begin": "",
         "broadcast": ""
       },
@@ -2371,7 +2371,7 @@
       },
       {
         "site": "prime",
-        "id": "B0GMLG9N9F",
+        "id": "B0GVPPZD24",
         "begin": "",
         "broadcast": ""
       },
@@ -2461,7 +2461,7 @@
       },
       {
         "site": "prime",
-        "id": "B0GPLKW2JR",
+        "id": "B0GL3FYJC8",
         "begin": "",
         "broadcast": ""
       },
@@ -3205,6 +3205,12 @@
       {
         "site": "dmhy",
         "id": "左撇子艾倫"
+      },
+      {
+        "site": "netflix",
+        "id": "82761534",
+        "begin": "2026-11-14T00:00:00.000Z",
+        "broadcast": "R/2026-11-14T00:00:00.000Z/P7D"
       }
     ]
   },
@@ -4975,7 +4981,7 @@
       },
       {
         "site": "prime",
-        "id": "B0GQY2J25T",
+        "id": "B0GWH2J4QX",
         "begin": "",
         "broadcast": ""
       },
@@ -5660,6 +5666,12 @@
       {
         "site": "dmhy",
         "id": "輪迴 花瓣"
+      },
+      {
+        "site": "netflix",
+        "id": "82795185",
+        "begin": "2026-11-14T00:00:00.000Z",
+        "broadcast": "R/2026-11-14T00:00:00.000Z/P7D"
       }
     ]
   },
@@ -8021,6 +8033,12 @@
         "id": "29194",
         "begin": "2026-10-08T15:00:00.000Z",
         "broadcast": "R/2026-10-08T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "prime",
+        "id": "B0HL6XL983",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
