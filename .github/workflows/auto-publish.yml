@@ -38,27 +38,35 @@ jobs:
       - name: Build
         run: npm run build
 
-      # 获取上游 bangumi-data 最新版本号，用于版本号乘数扩充法计算：
+      # 获取上游 bangumi-data 的版本号，用于版本号乘数扩充法计算：
       # 上游 patch 升级 → 对齐上游 × 100（如 0.3.21702 → 0.3.21800）
       # 上游未变 → 内部修订 +1（如 0.3.21700 → 0.3.21701）
-      - name: Get upstream latest version
+      - name: Get upstream version
         id: upstream
         run: |
-          UP_VER=$(curl -s -m 10 "https://api.github.com/repos/bangumi-data/bangumi-data/tags?per_page=1" | node -e "
+          UP_VER=$(curl -s -m 10 "https://api.github.com/repos/bangumi-data/bangumi-data/tags?per_page=10" | node -e "
             let d=[];
-            try { d=JSON.parse(require('fs').readFileSync('/dev/stdin','utf8').trim()||'[]'); } catch(e){}
-            if(d[0] && d[0].name) console.log(d[0].name.replace(/^v/,''));
+            try { d=JSON.parse(require('fs').readFileSync(0,'utf8').trim()||'[]'); } catch(e){}
+            if (!Array.isArray(d)) d=[];
+            const vs = d.map(x => x && x.name ? String(x.name).replace(/^v/,'') : '')
+                        .filter(v => /^\d+\.\d+\.\d+$/.test(v));
+            vs.sort((a, b) => {
+              const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
+              for (let i = 0; i < 3; i++) { if (pa[i] !== pb[i]) return pa[i] - pb[i]; }
+              return 0;
+            });
+            console.log(vs.length ? vs[vs.length - 1] : '');
           " 2>/dev/null || echo "")
           if [ -z "$UP_VER" ]; then
             # 只纳入语义化版本标签，排除 delete 等非版本 tag：
-            # 字母开头的引用经 sort -V 会排在数字之后，tail -1 会误取为最新版本
+            # 字母开头的引用经 sort -V 会排在数字之后，tail -1 会误取该引用为版本号
             UP_VER=$(git ls-remote --tags https://github.com/bangumi-data/bangumi-data.git 2>/dev/null \
               | grep -v '\^{}' | awk '{print $2}' \
               | sed -E 's|^refs/tags/v?||' \
               | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
           fi
           echo "version=$UP_VER" >> $GITHUB_OUTPUT
-          echo "::notice::上游最新版本: ${UP_VER:-未知}"
+          echo "::notice::上游版本: ${UP_VER:-未知}"
 
       - name: Check if version changed
         id: version
@@ -139,8 +147,8 @@ jobs:
             const up_str  = process.env.UP_VER;
 
             function parseVer(s) {
-              const m = String(s || '').match(/^(\d+)\.(\d+)\.(\d+)/);
-              if (!m) return [0, 3, 200];
+              const m = String(s || '').trim().match(/^(\d+)\.(\d+)\.(\d+)$/);
+              if (!m) { console.error('invalid version: ' + s); process.exit(1); }
               return [Number(m[1]), Number(m[2]), Number(m[3])];
             }
 
