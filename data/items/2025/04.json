@@ -1784,6 +1784,12 @@
       {
         "site": "acgnx",
         "id": "隨興旅"
+      },
+      {
+        "site": "bilibili",
+        "id": "480140444",
+        "begin": "2026-09-28T08:59:00.000Z",
+        "broadcast": "R/2026-09-28T08:59:00.000Z/P7D"
       }
     ]
   },
@@ -7047,6 +7053,13 @@
       {
         "site": "prime",
         "id": "B0FWDTW9DM",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "ani_one",
+        "id": "PLXRz9GGqYi3k",
+        "url": "https://www.youtube.com/watch?v=-vvGc-RVZW4&list=PLXRz9GGqYi3k",
         "begin": "",
         "broadcast": ""
       }

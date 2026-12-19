@@ -240,6 +240,12 @@
       {
         "site": "aniList",
         "id": "67"
+      },
+      {
+        "site": "abema",
+        "id": "150-1sxzbuegpxp",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -1346,6 +1352,12 @@
       {
         "site": "aniList",
         "id": "248"
+      },
+      {
+        "site": "abema",
+        "id": "168-35",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

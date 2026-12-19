@@ -232,6 +232,12 @@
       {
         "site": "acgnx",
         "id": "絕唱"
+      },
+      {
+        "site": "abema",
+        "id": "115-141",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -2573,6 +2579,12 @@
       {
         "site": "acgnx",
         "id": "義風"
+      },
+      {
+        "site": "abema",
+        "id": "709-8",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
