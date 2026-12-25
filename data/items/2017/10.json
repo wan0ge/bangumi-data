@@ -2356,6 +2356,12 @@
       {
         "site": "acgnx",
         "id": "魚乾|乾物"
+      },
+      {
+        "site": "abema",
+        "id": "19-20",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -3189,6 +3195,12 @@
       {
         "site": "dmhy",
         "id": "五葉草"
+      },
+      {
+        "site": "disneyplus",
+        "id": "d53ed322-9ade-4d24-bfce-6ebe59884283",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -4226,7 +4238,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "7MA7hdkbUWOr",
+        "id": "420d7888-b13c-4089-b48a-2705b2574178",
         "begin": "",
         "broadcast": ""
       },
@@ -4798,6 +4810,12 @@
         "id": "26-65",
         "begin": "",
         "broadcast": ""
+      },
+      {
+        "site": "disneyplus",
+        "id": "218b432c-34ec-449a-ba3f-34e8bf7127a8",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -5190,6 +5208,12 @@
       {
         "site": "prime",
         "id": "B0HRHMJRMM",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "disneyplus",
+        "id": "fb900a73-836c-4b54-891d-349c50776d08",
         "begin": "",
         "broadcast": ""
       }

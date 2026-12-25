@@ -264,6 +264,12 @@
       {
         "site": "anidb",
         "id": "9453"
+      },
+      {
+        "site": "prime",
+        "id": "B0F3MWGYJ1",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -401,6 +407,12 @@
       {
         "site": "aniList",
         "id": "12859"
+      },
+      {
+        "site": "disneyplus",
+        "id": "63ff7ebc-de10-4832-a27c-0b25572d7d58",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

@@ -677,6 +677,12 @@
       {
         "site": "acgnx",
         "id": "獻上 祝福"
+      },
+      {
+        "site": "disneyplus",
+        "id": "6b9627c9-4d5c-4fce-aeff-86c898b325d6",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -1484,6 +1490,12 @@
       {
         "site": "acgnx",
         "id": "幼女戰記"
+      },
+      {
+        "site": "disneyplus",
+        "id": "4ffb49f5-b14d-4d4f-ae67-f93014e4e077",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

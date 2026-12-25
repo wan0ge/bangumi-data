@@ -159,7 +159,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "1Mw6AaFMAfzE",
+        "id": "b48cdede-9f45-4897-8e5d-da9a13f84fe9",
         "begin": "",
         "broadcast": ""
       },
@@ -675,7 +675,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "67NJTGASIVBY",
+        "id": "25094c75-ecda-43eb-a718-0a456fdb9076",
         "begin": "",
         "broadcast": ""
       },
@@ -2507,7 +2507,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "75nHOiRubGRL",
+        "id": "9eaf6969-094c-4219-9e95-23912a428f73",
         "begin": "",
         "broadcast": ""
       },
@@ -2868,7 +2868,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "5I6JkWfEmf0M",
+        "id": "c0ed3ad5-47e8-42f1-b54e-e22f5a7d98e9",
         "begin": "",
         "broadcast": ""
       },
@@ -2939,7 +2939,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "4HFbN55sAh0i",
+        "id": "d45b72d4-3c8d-4961-960a-c0c182890189",
         "begin": "",
         "broadcast": ""
       },
@@ -3656,6 +3656,12 @@
       {
         "site": "acgnx",
         "id": "超喜歡你"
+      },
+      {
+        "site": "disneyplus",
+        "id": "3c235166-b66b-42a3-bff0-08d9e55c7c4f",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -4771,6 +4777,12 @@
       {
         "site": "dmhy",
         "id": "盾 勇者"
+      },
+      {
+        "site": "disneyplus",
+        "id": "0b03414a-4d1d-4f84-b296-1472c86ae49a",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -4963,6 +4975,12 @@
       {
         "site": "abema",
         "id": "190-32",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "disneyplus",
+        "id": "0e46c665-5191-407f-8dc5-e22a0095578c",
         "begin": "",
         "broadcast": ""
       }
@@ -5933,7 +5951,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "2icwhag0ihkG",
+        "id": "67d120a3-5d6d-4b7d-9e0f-e2bff9936702",
         "begin": "",
         "broadcast": ""
       },
@@ -6112,6 +6130,12 @@
       {
         "site": "acgnx",
         "id": "間諜 家"
+      },
+      {
+        "site": "disneyplus",
+        "id": "1ad522c4-bd79-464f-b483-c2fa01aaca2e",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

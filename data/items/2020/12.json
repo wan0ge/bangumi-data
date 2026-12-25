@@ -71,7 +71,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "5D0Qx5ecSvHm",
+        "id": "5172153f-67d2-4011-bd11-6bec28ba0470",
         "begin": "",
         "broadcast": ""
       },
@@ -403,6 +403,12 @@
       {
         "site": "aniList",
         "id": "113596"
+      },
+      {
+        "site": "abema",
+        "id": "210-23",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -730,6 +736,12 @@
       {
         "site": "anidb",
         "id": "13175"
+      },
+      {
+        "site": "abema",
+        "id": "19-82",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   }

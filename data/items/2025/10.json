@@ -318,7 +318,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "1x8GPWt9gtZ5",
+        "id": "62114046-aeac-442f-aa99-21ce55571bb2",
         "begin": "",
         "broadcast": ""
       },
@@ -456,7 +456,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "7NDQcudIe9lb",
+        "id": "42f9cb8f-ac7f-4a4c-8c21-59f0aefd7004",
         "begin": "",
         "broadcast": ""
       },
@@ -658,7 +658,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "2bWFeHM2CphR",
+        "id": "1c9958ec-c134-4da8-91c4-35103762e48d",
         "begin": "",
         "broadcast": ""
       },
@@ -1005,6 +1005,12 @@
       {
         "site": "dmhy",
         "id": "變身 聖誕 老人"
+      },
+      {
+        "site": "disneyplus",
+        "id": "e7c66986-58cf-42fd-8f34-f6ba421a62ab",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -1256,6 +1262,12 @@
       {
         "site": "dmhy",
         "id": "婚戒物語"
+      },
+      {
+        "site": "abema",
+        "id": "149-22",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -1533,7 +1545,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "40h9QMIp3KLK",
+        "id": "0c935a74-3b7a-446d-9c98-4f9a1db505d8",
         "begin": "",
         "broadcast": ""
       },
@@ -1701,7 +1713,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "5FMsdoZFLAAb",
+        "id": "fc20b0bc-90b6-45b3-b56a-ad3a5cb2b855",
         "begin": "",
         "broadcast": ""
       },
@@ -1732,6 +1744,12 @@
       {
         "site": "dmhy",
         "id": "異世界 美食家"
+      },
+      {
+        "site": "abema",
+        "id": "536-6",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -2120,6 +2138,12 @@
       {
         "site": "dmhy",
         "id": "間諜 家"
+      },
+      {
+        "site": "disneyplus",
+        "id": "1ad522c4-bd79-464f-b483-c2fa01aaca2e",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -2350,7 +2374,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "53ckjHHZBSuJ",
+        "id": "1b5b2577-7510-43af-bc59-07c076aa9521",
         "begin": "",
         "broadcast": ""
       },
@@ -2540,7 +2564,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "6PxN7DWrJ0Tc",
+        "id": "44fab4fe-a743-4647-9ee9-80aad19b7d13",
         "begin": "",
         "broadcast": ""
       },
@@ -2728,7 +2752,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "2OUEy08v345B",
+        "id": "30080234-8a04-4fe6-b43c-789066b33420",
         "begin": "",
         "broadcast": ""
       },
@@ -3087,7 +3111,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "2gt2sWpbdw1j",
+        "id": "c0ea9713-7711-4302-aa68-eeddd9fd1604",
         "begin": "",
         "broadcast": ""
       },
@@ -3208,7 +3232,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "kInqp1IJIWat",
+        "id": "a429b5ca-e1f9-4cd5-b170-7c75429edc14",
         "begin": "",
         "broadcast": ""
       },
@@ -5240,7 +5264,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "4gmIbyTMUd9Y",
+        "id": "3da4e677-9efe-4c21-b726-be734889b151",
         "begin": "",
         "broadcast": ""
       },
@@ -5334,7 +5358,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "1qX4vn0iWkXk",
+        "id": "eee7b74b-4706-4960-9abc-3837c64b94a7",
         "begin": "",
         "broadcast": ""
       },
@@ -5940,7 +5964,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "5BZBOhidb5sD",
+        "id": "7ca5f3e3-5f64-4670-ad70-fca7409e2cad",
         "begin": "",
         "broadcast": ""
       },
@@ -6115,6 +6139,12 @@
       {
         "site": "dmhy",
         "id": "馬娘 蘆毛灰"
+      },
+      {
+        "site": "disneyplus",
+        "id": "763bd0c6-f906-407b-9750-f672117e639a",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -7048,6 +7078,12 @@
       {
         "site": "anibt",
         "id": "585457"
+      },
+      {
+        "site": "abema",
+        "id": "54-85",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -7175,13 +7211,13 @@
     "title": "ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ ハーツラビュル",
     "titleTranslate": {
       "zh-Hans": [
-        "迪士尼 扭曲仙境"
+        "迪士尼 扭曲仙境 EPISODE of HEARTSLABYUL"
       ],
       "zh-Hant": [
-        "迪士尼扭曲仙境：動畫版"
+        "迪士尼扭曲仙境：動畫版－紅心宿舍篇"
       ],
       "en": [
-        "Disney Twisted-Wonderland: The Animation"
+        "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul"
       ]
     },
     "type": "web",
@@ -7198,7 +7234,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "1m1SabYIfXvf",
+        "id": "83e74fdb-91c4-49d2-99b7-cb89d545fe97",
         "begin": "",
         "broadcast": ""
       },

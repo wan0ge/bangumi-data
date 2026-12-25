@@ -682,6 +682,12 @@
         "id": "B0FPYPWNT4",
         "begin": "",
         "broadcast": ""
+      },
+      {
+        "site": "disneyplus",
+        "id": "a9a50502-5c5c-4e57-afb6-c13e851c7348",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -1395,6 +1401,12 @@
         "video_sn": "52717",
         "begin": "2026-11-04T04:00:00.000Z",
         "broadcast": "R/2026-11-04T04:00:00.000Z/P7D"
+      },
+      {
+        "site": "abema",
+        "id": "248-1",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -3691,7 +3703,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "5dX5AAqsoaiY",
+        "id": "ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3",
         "begin": "",
         "broadcast": ""
       },

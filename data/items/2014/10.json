@@ -1673,7 +1673,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "3C5tievh5GXE",
+        "id": "5082003a-3e9e-44c1-bac0-1ddac939e1ca",
         "begin": "",
         "broadcast": ""
       },
@@ -1696,6 +1696,12 @@
       {
         "site": "acgnx",
         "id": "觸發"
+      },
+      {
+        "site": "prime",
+        "id": "B0HRDJRTPZ",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
