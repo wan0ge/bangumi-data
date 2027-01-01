@@ -3139,6 +3139,18 @@
       {
         "site": "acgnx",
         "id": "戲人"
+      },
+      {
+        "site": "gamer",
+        "id": "63284",
+        "begin": "2026-12-31T16:00:00.000Z",
+        "broadcast": "R/2026-12-31T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "gamer_hk",
+        "id": "63284",
+        "begin": "2026-12-31T16:00:00.000Z",
+        "broadcast": "R/2026-12-31T16:00:00.000Z/P7D"
       }
     ]
   },
@@ -4456,12 +4468,6 @@
         "begin": "2019-06-10T16:00:00.000Z",
         "broadcast": "R/2019-06-10T16:00:00.000Z/P7D",
         "comment": "中文: PLuxqoToY7UciYpEy-PNmSPfsgDlxjOP6d"
-      },
-      {
-        "site": "unext",
-        "id": "SID0028312",
-        "begin": "2020-12-11T03:00:00.000Z",
-        "broadcast": "R/2020-12-11T03:00:00.000Z/P7D"
       },
       {
         "site": "danime",

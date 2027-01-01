@@ -42,7 +42,7 @@
       },
       {
         "site": "tmdb",
-        "id": "tv/88617/season/2"
+        "id": "tv/79024/season/2"
       },
       {
         "site": "mal",
@@ -4108,12 +4108,6 @@
         "id": "28962",
         "begin": "2026-06-30T15:00:00.000Z",
         "broadcast": "R/2026-06-30T15:00:00.000Z/P7D"
-      },
-      {
-        "site": "netflix",
-        "id": "81414745",
-        "begin": "",
-        "broadcast": ""
       }
     ]
   },

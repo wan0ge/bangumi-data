@@ -5082,9 +5082,9 @@
     },
     "type": "tv",
     "lang": "ja",
-    "officialSite": "http://fs.iwatobi-sc.com/",
+    "officialSite": "https://www.anime-chiikawa.jp/info.html",
     "begin": "2022-04-03T20:40:00.000Z",
-    "end": "",
+    "end": "2025-04-30T20:40:00.000Z",
     "comment": "",
     "sites": [
       {
@@ -5143,7 +5143,7 @@
       },
       {
         "site": "prime",
-        "id": "B0DD825MN9",
+        "id": "B0B8MQW1HJ",
         "begin": "",
         "broadcast": ""
       },
@@ -5617,12 +5617,6 @@
         "id": "28965",
         "begin": "2026-06-30T15:00:00.000Z",
         "broadcast": "R/2026-06-30T15:00:00.000Z/P7D"
-      },
-      {
-        "site": "netflix",
-        "id": "81677549",
-        "begin": "",
-        "broadcast": ""
       }
     ]
   },

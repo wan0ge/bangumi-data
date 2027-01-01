@@ -4932,6 +4932,14 @@
       {
         "site": "tmdb",
         "id": "tv/64196/season/0/episode/14"
+      },
+      {
+        "site": "mal",
+        "id": "37087"
+      },
+      {
+        "site": "aniList",
+        "id": "101083"
       }
     ]
   },

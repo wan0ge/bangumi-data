@@ -4772,6 +4772,18 @@
       {
         "site": "tmdb",
         "id": "tv/96196/season/2"
+      },
+      {
+        "site": "mal",
+        "id": "40957"
+      },
+      {
+        "site": "aniList",
+        "id": "114304"
+      },
+      {
+        "site": "anidb",
+        "id": "15336"
       }
     ]
   },

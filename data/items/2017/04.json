@@ -5784,12 +5784,6 @@
         "broadcast": "R/2026-06-30T15:00:00.000Z/P7D"
       },
       {
-        "site": "netflix",
-        "id": "80242862",
-        "begin": "",
-        "broadcast": ""
-      },
-      {
         "site": "prime",
         "id": "B0H625ZVBL",
         "begin": "",
@@ -5836,6 +5830,18 @@
       {
         "site": "anidb",
         "id": "12344"
+      },
+      {
+        "site": "ani_one",
+        "id": "PLEDA8hQNWj1k",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "ani_one_asia",
+        "id": "PLLdUSWlsMoKg",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
